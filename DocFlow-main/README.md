@@ -199,13 +199,6 @@ This project is open-source and available under the **MIT License**.
 
 ---
 
-## 👨‍💻 Author
-
-Developed by **Sai**
-GitHub: [https://github.com/Sai-11011](https://github.com/Sai-11011)
-
----
-
 > **DocuFlow demonstrates a production-ready RAG architecture using modern AI tooling, suitable for real-world applications and technical interviews.**
 
 
